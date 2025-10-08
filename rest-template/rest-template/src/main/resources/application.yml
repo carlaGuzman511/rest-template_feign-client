@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: rest-template
+
+server:
+  port: 8085
+
+services:
+  products:
+    base-url: http://localhost:8081/api/products
